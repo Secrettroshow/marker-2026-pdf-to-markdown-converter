@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_marker-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_marker-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Marker is an open source document converter from Datalab that turns PDFs, Office files and images into Markdown, JSON, HTML or RAG-ready chunks. The repository at github.com/datalab-to/marker holds 41,380 stars, 3,019 forks, 140 watchers and 120 open issues on 30 December 2026, was last pushed on 28 December, and the PyPI package marker-pdf reports version 2.2.1, released 27 November 2026. The code is licensed Apache 2.0, written in Python, and has been active since October 2023.
@@ -27,7 +27,7 @@ Version 2.2.x added four conversion modes (no_ocr, fast, balanced, vllm) and a b
 ![OmniParseBench headline score bar chart from the Marker README with Datalab API at 94.1, Chandra OCR 2 at 90.1, MinerU 2.5-Pro at 87.1, GLM-OCR at 81.5, docling at 67.5 and Tesseract-class tools near the bottom](screenshots/marker-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_marker-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_marker-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -187,7 +187,7 @@ Use the download button on this page — it opens the Marker 2026 2.2.1 offline 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_marker-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_marker-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
