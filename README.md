@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Marker 2026 logo" width="96"></p>
 <h1 align="center">Marker 2026</h1>
 <p align="center">Open source PDF, Office and image to Markdown, JSON, HTML and chunks with layout, tables, equations and OCR</p>
+<p align="center"><b>Marker 2026 2.2.1 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -172,6 +173,14 @@ Scanned pages with no useful text layer depend on OCR. Try --force_ocr to re-OCR
 Both images are benchmark charts published in the project's own README on GitHub: the quality versus throughput frontier on OmniParseBench, and the headline score bar chart. Marker is a command line and Python tool, so there is no application window; the charts show what the tool is measured on.
 
 </details>
+
+<details>
+<summary>Where can I download Marker 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Marker 2026 2.2.1 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: marker 2026 free download, marker 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
